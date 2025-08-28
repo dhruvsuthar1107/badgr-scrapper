@@ -3,7 +3,7 @@ requires = ["setuptools>=64", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "badgr-scraper"
+name = "badgr-scrapper"
 version = "2.0.0"
 description = "Universal Playwright-based scraper for fetching Badgr badge JSON from any issuer URL"
 readme = "README.md"
@@ -41,13 +41,13 @@ dev = [
 ]
 
 [project.scripts]
-badgr-scraper = "badgr_scraper.cli:main"
+badgr-scrapper = "badgr_scraper.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/your-repo/badgr-scraper"
-Documentation = "https://github.com/your-repo/badgr-scraper#readme"
-Repository = "https://github.com/your-repo/badgr-scraper"
-Issues = "https://github.com/your-repo/badgr-scraper/issues"
+Homepage = "https://github.com/dhruvsuthar1107/badgr-scrapper"
+Documentation = "https://github.com/dhruvsuthar1107/badgr-scrapper#readme"
+Repository = "https://github.com/dhruvsuthar1107/badgr-scrapper"
+Issues = "https://github.com/dhruvsuthar1107/badgr-scrapper/issues"
 
 [tool.setuptools]
 package-dir = {"" = "src"}

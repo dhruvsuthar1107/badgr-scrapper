@@ -13,7 +13,7 @@ Features:
 """
 
 __version__ = "2.0.0"
-__author__ = "DCC Gen AI"
+__author__ = "Dhruv Satish Suthar"
 __description__ = "Playwright-based Badgr badge scraper"
 
 # Import main function for easy access

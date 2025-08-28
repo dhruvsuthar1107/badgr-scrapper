@@ -30,8 +30,8 @@ A comprehensive **Playwright-based web scraper** for extracting badge informatio
 1. **Clone the repository:**
 
    ```bash
-   git clone https://github.com/your-repo/badgr-scraper.git
-   cd badgr-scraper
+   git clone https://github.com/dhruvsuthar1107/badgr-scrapper.git
+   cd badgr-scrapper
    ```
 
 2. **Create a virtual environment:**
@@ -80,7 +80,7 @@ python main.py https://badgr.com/public/issuers/ISSUER_ID/badges --verbose
 pip install -e .
 
 # Use the CLI command
-badgr-scraper https://wgu.badgr.com/public/issuers/UP3FmZ9nS0amwFynM_5yUA/badges
+badgr-scrapper https://wgu.badgr.com/public/issuers/UP3FmZ9nS0amwFynM_5yUA/badges
 ```
 
 ## 📖 Detailed Usage
@@ -207,8 +207,8 @@ badgr-scraper/
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-repo/badgr-scraper.git
-cd badgr-scraper
+git clone https://github.com/dhruvsuthar1107/badgr-scrapper.git
+cd badgr-scrapper
 
 # Create virtual environment
 python -m venv venv
@@ -330,7 +330,7 @@ if __name__ == "__main__":
 
 1. **Check the logs**: Detailed logs are saved in the `logs/` directory
 2. **Run with verbose mode**: Use `--verbose` for detailed debugging information
-3. **Check existing issues**: Search [GitHub issues](https://github.com/your-repo/badgr-scraper/issues)
+3. **Check existing issues**: Search [GitHub issues](https://github.com/dhruvsuthar1107/badgr-scrapper/issues)
 4. **Create a new issue**: Include your OS, Python version, and error details
 
 ## 📄 License
@@ -385,11 +385,11 @@ Contributions are welcome! Please feel free to submit issues and pull requests.
 ## 📞 Support
 
 - **Documentation**: [README.md](README.md) and [INSTALL.md](INSTALL.md)
-- **Issues**: [GitHub Issues](https://github.com/your-repo/badgr-scraper/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/your-repo/badgr-scraper/discussions)
+- **Issues**: [GitHub Issues](https://github.com/dhruvsuthar1107/badgr-scrapper/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/dhruvsuthar1107/badgr-scrapper/discussions)
 
 ---
 
-**Made with ❤️ by DCC Gen AI**
+**Made with ❤️ by Dhruv Satish Suthar**
 
 _Empowering digital credential research and development_

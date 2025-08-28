@@ -110,7 +110,7 @@ def print_usage():
     print("  python main.py https://example.badgr.com/public/issuers/ISSUER_ID/badges ./my_badges")
     print("  python main.py https://badgr.com/public/issuers/ISSUER_ID/badges --show-browser --verbose")
     print()
-    print("For more information, visit: https://github.com/your-repo/badgr-scraper")
+    print("For more information, visit: https://github.com/dhruvsuthar1107/badgr-scrapper")
 
 
 if __name__ == '__main__':

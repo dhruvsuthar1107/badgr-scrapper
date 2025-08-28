@@ -15,7 +15,7 @@ This guide will help you install and set up the Badgr Scraper on your system.
 1. **Clone the repository:**
 
    ```bash
-   git clone https://github.com/your-repo/badgr-scraper.git
+   https://github.com/dhruvsuthar1107/badgr-scrapper.git
    cd badgr-scraper
    ```
 
@@ -53,7 +53,7 @@ This guide will help you install and set up the Badgr Scraper on your system.
 1. **Install directly from the repository:**
 
    ```bash
-   pip install git+https://github.com/your-repo/badgr-scraper.git
+   pip install git+https://github.com/dhruvsuthar1107/badgr-scrapper.git
    ```
 
 2. **Install Playwright browsers:**
@@ -66,8 +66,8 @@ This guide will help you install and set up the Badgr Scraper on your system.
 1. **Clone and install in development mode:**
 
    ```bash
-   git clone https://github.com/your-repo/badgr-scraper.git
-   cd badgr-scraper
+   git clone https://github.com/dhruvsuthar1107/badgr-scrapper.git
+   cd badgr-scrapper
    pip install -e .
    ```
 
@@ -161,8 +161,8 @@ pip install --proxy http://user:password@proxyserver:port -r requirements.txt
 
 3. **Use Command Prompt or PowerShell:**
    ```cmd
-   git clone https://github.com/your-repo/badgr-scraper.git
-   cd badgr-scraper
+   git clone https://github.com/dhruvsuthar1107/badgr-scrapper.git
+   cd badgr-scrapper
    python -m venv venv
    venv\Scripts\activate
    pip install -r requirements.txt
@@ -184,8 +184,8 @@ pip install --proxy http://user:password@proxyserver:port -r requirements.txt
 
 3. **Installation:**
    ```bash
-   git clone https://github.com/your-repo/badgr-scraper.git
-   cd badgr-scraper
+   git clone https://github.com/dhruvsuthar1107/badgr-scrapper.git
+   cd badgr-scrapper
    python3 -m venv venv
    source venv/bin/activate
    pip install -r requirements.txt
@@ -203,8 +203,8 @@ pip install --proxy http://user:password@proxyserver:port -r requirements.txt
 
 2. **Installation:**
    ```bash
-   git clone https://github.com/your-repo/badgr-scraper.git
-   cd badgr-scraper
+   git clone https://github.com/dhruvsuthar1107/badgr-scrapper.git
+   cd badgr-scrapper
    python3 -m venv venv
    source venv/bin/activate
    pip install -r requirements.txt
@@ -226,8 +226,8 @@ pip install --proxy http://user:password@proxyserver:port -r requirements.txt
 
 2. **Installation:**
    ```bash
-   git clone https://github.com/your-repo/badgr-scraper.git
-   cd badgr-scraper
+   git clone https://github.com/dhruvsuthar1107/badgr-scrapper.git
+   cd badgr-scrapper
    python3 -m venv venv
    source venv/bin/activate
    pip install -r requirements.txt
@@ -265,7 +265,7 @@ Once installation is complete, you can:
 If you encounter issues:
 
 1. Check the [troubleshooting section](#troubleshooting) above
-2. Search existing [GitHub issues](https://github.com/your-repo/badgr-scraper/issues)
+2. Search existing [GitHub issues](https://github.com/dhruvsuthar1107/badgr-scrapper/issues)
 3. Create a new issue with:
    - Your operating system and version
    - Python version (`python --version`)

@@ -17,18 +17,18 @@ def read_requirements():
         return [line.strip() for line in fh if line.strip() and not line.startswith("#")]
 
 setup(
-    name="badgr-scraper",
+    name="badgr-scrapper",
     version="2.0.0",
-    author="DCC Gen AI",
-    author_email="contact@dccgenai.com",
+    author="Dhruv Satish Suthar",
+    author_email="dhruv@oneorigin.us",
     description="Universal Playwright-based scraper for fetching Badgr badge JSON from any issuer URL",
     long_description=read_readme(),
     long_description_content_type="text/markdown",
-    url="https://github.com/your-repo/badgr-scraper",
+    url="https://github.com/dhruvsuthar1107/badgr-scrapper",
     project_urls={
-        "Bug Reports": "https://github.com/your-repo/badgr-scraper/issues",
-        "Source": "https://github.com/your-repo/badgr-scraper",
-        "Documentation": "https://github.com/your-repo/badgr-scraper#readme",
+        "Bug Reports": "https://github.com/dhruvsuthar1107/badgr-scrapper/issues",
+        "Source": "https://github.com/dhruvsuthar1107/badgr-scrapper",
+        "Documentation": "https://github.com/dhruvsuthar1107/badgr-scrapper#readme",
     },
     packages=find_packages(where="src"),
     package_dir={"": "src"},
@@ -59,7 +59,7 @@ setup(
     },
     entry_points={
         "console_scripts": [
-            "badgr-scraper=badgr_scraper.cli:main",
+            "badgr-scrapper=badgr_scraper.cli:main",
         ],
     },
     keywords="badgr badges scraper playwright web-scraping digital-credentials",

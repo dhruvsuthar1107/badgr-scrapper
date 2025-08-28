@@ -112,7 +112,7 @@ def print_banner():
 
 def print_usage():
     """Print usage information."""
-    print("Usage: badgr-scraper <issuer_url> [output_directory] [options]")
+    print("Usage: badgr-scrapper <issuer_url> [output_directory] [options]")
     print()
     print("Arguments:")
     print("  issuer_url        Badgr issuer URL (required)")
@@ -124,11 +124,11 @@ def print_usage():
     print("  -h, --help        Show this help message")
     print()
     print("Examples:")
-    print("  badgr-scraper https://wgu.badgr.com/public/issuers/UP3FmZ9nS0amwFynM_5yUA/badges")
-    print("  badgr-scraper https://example.badgr.com/public/issuers/ISSUER_ID/badges ./my_badges")
-    print("  badgr-scraper https://badgr.com/public/issuers/ISSUER_ID/badges --show-browser --verbose")
+    print("  badgr-scrapper https://wgu.badgr.com/public/issuers/UP3FmZ9nS0amwFynM_5yUA/badges")
+    print("  badgr-scrapper https://example.badgr.com/public/issuers/ISSUER_ID/badges ./my_badges")
+    print("  badgr-scrapper https://badgr.com/public/issuers/ISSUER_ID/badges --show-browser --verbose")
     print()
-    print("For more information, visit: https://github.com/your-repo/badgr-scraper")
+    print("For more information, visit: https://github.com/dhruvsuthar1107/badgr-scrapper")
 
 
 if __name__ == "__main__":
