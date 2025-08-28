@@ -1,0 +1,10 @@
+# Core dependencies
+playwright>=1.40.0
+asyncio
+
+# Development dependencies (optional)
+pytest>=7.0.0
+black>=23.0.0
+flake8>=6.0.0
+
+# Note: After installing, run: playwright install chromium
